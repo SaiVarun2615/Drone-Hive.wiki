@@ -11,13 +11,3 @@ Follow the instructions [here](https://ardupilot.org/mavproxy/docs/getting_start
 ### 3. Clone the Repository
 ```bash
 https://github.com/SaiVarun2615/Drone-Hive.git
-
-### 3.Install the dependencies
-pip install -r requirements.txt
-
-### 4.Run the program
-Run main.py
-Open the app.html webpage
-
-Note:
-You can refer this video to setup and run the simulation [Link](https://www.youtube.com/watch?v=tgvd-kphUN0&t=1675s).3
